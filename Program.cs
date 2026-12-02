@@ -14,6 +14,13 @@ class Program
 {
     static void Main(string[] args)
     {
+        string[] gameTitles = ["Fortnite", "Among Us", "Minecraft", "Roblox", "GTA6"];
+        double[] minutesPlayed = [1999, 1832, 23641, 12746, 27642];
         
+        
+        for (int i = 0; i < gameTitles.Length; i++)
+        {
+            System.Console.WriteLine($"{gameTitles[i]} : {minutesPlayed[i]} minutes");
+        }
     }
 }
